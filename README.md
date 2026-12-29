@@ -101,6 +101,10 @@ Kết quả thực tế khi chạy `docker images cart-service` trên Docker `29
   QuickBite cart-service is running on port 8080!
   ```
 
+### Ảnh chụp màn hình minh chứng (`docker images`)
+
+![So sánh dung lượng Docker images](docker_images.png)
+
 ---
 
 ## GIAI ĐOẠN 5: GÓC MỞ RỘNG & CÂU HỎI PHẢN BIỆN
